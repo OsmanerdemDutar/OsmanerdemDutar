@@ -1,6 +1,6 @@
 ### Hi there, I'm Osman! 👋
 
-I'm a 2nd year **Computer Engineering** student at **Hacettepe University**, deeply passionate about **Cybersecurity**. 
+I'm a 3rd year **Computer Engineering** student at **Hacettepe University**, deeply passionate about **Cyber Security**. 
 
 - 🔭 I’m currently focusing on **Web Application Security** and **Penetration Testing**.
 - 🌱 I’m currently refining my skills in **Network Security (NAC)** and **Algorithm Optimization**.
